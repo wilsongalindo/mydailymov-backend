@@ -1,0 +1,23 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env vars
+.env
+
+# Docker
+docker-data/
+
+# Maven local
+.mvn/wrapper/maven-wrapper.properties
